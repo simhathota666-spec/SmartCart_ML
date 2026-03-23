@@ -1,0 +1,1 @@
+This is a SmartCart Segmentation System based on Unsupervised Machine Learning.
